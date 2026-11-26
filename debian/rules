@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	env -u CFLAGS -u CPPFLAGS -u LDFLAGS $(MAKE)
+
+override_dh_auto_install:
+	env -u CFLAGS -u CPPFLAGS -u LDFLAGS $(MAKE) install \
+		DESTDIR=$(CURDIR)/debian/linux-dcui PREFIX=/usr
+	install -D -m 644 debian/getty-override.conf \
+		$(CURDIR)/debian/linux-dcui/usr/share/linux-dcui/getty@tty1.service.d/override.conf
+
+override_dh_auto_test:

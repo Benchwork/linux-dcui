@@ -1,0 +1,19 @@
+Source: linux-dcui
+Section: utils
+Priority: optional
+Maintainer: Linux DCUI <linux-dcui@localhost>
+Build-Depends: debhelper-compat (= 13), libncurses-dev, libpam0g-dev
+Rules-Requires-Root: no
+Standards-Version: 4.7.2
+
+Package: linux-dcui
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Recommends: iputils-ping, systemd
+Description: ESXi-style direct console for Linux
+ Small ncurses console for a Linux virtual terminal. It shows the host,
+ CPU, memory, disk, and management network from procfs and sysfs, and can
+ change that network, SSH, and the power state.
+ .
+ The package does not replace getty. A sample drop-in is installed under
+ /usr/share/linux-dcui for an optional tty1 takeover.

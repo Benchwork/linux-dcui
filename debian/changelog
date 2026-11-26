@@ -1,0 +1,56 @@
+linux-dcui (1.0.8) unstable; urgency=medium
+
+  * Scroll the left-hand interface list with the arrow keys when it does not fit.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 21:15:00 -0500
+
+linux-dcui (1.0.7) unstable; urgency=medium
+
+  * Accept an 80x23 terminal, which is what the Proxmox shell provides.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 21:10:00 -0500
+
+linux-dcui (1.0.6) unstable; urgency=medium
+
+  * Add Troubleshooting option to open linux-dcui on tty1 after reboot.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 21:00:00 -0500
+
+linux-dcui (1.0.5) unstable; urgency=medium
+
+  * Move Drop to local shell onto the system menu, under View System Logs.
+  * Add Exit linux-dcui under Troubleshooting Options.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 20:45:00 -0500
+
+linux-dcui (1.0.4) unstable; urgency=medium
+
+  * Blank the console after five minutes idle: one minute in black and white, then the screen stays off until a key.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 20:20:00 -0500
+
+linux-dcui (1.0.3) unstable; urgency=medium
+
+  * Build on Debian 12 so the package installs on Proxmox VE 8 (glibc 2.36) and VE 9.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 19:40:00 -0500
+
+linux-dcui (1.0.2) unstable; urgency=medium
+
+  * Keep Proxmox bridge, bond, and VLAN lines when changing the management address.
+  * Add hostname, root password, and Proxmox service actions that also work on plain Linux.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 19:30:00 -0500
+
+linux-dcui (1.0.1) unstable; urgency=medium
+
+  * Require an administrator login before F2 or F12.
+  * Keep the dashboard on screen when a function key is not recognized.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 19:05:00 -0500
+
+linux-dcui (1.0.0) unstable; urgency=medium
+
+  * Initial package.
+
+ -- Linux DCUI <linux-dcui@localhost>  Wed, 25 Nov 2026 18:40:00 -0500

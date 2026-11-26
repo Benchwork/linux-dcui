@@ -1,0 +1,10 @@
+linux-dcui
+src/*.o
+*.o
+*.deb
+debian/.debhelper/
+debian/files
+debian/linux-dcui/
+debian/*.substvars
+debian/*.debhelper.log
+debian/debhelper-build-stamp
