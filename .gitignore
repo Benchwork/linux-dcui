@@ -1,4 +1,4 @@
-linux-dcui
+/linux-dcui
 src/*.o
 *.o
 *.deb
