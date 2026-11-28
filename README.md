@@ -1,6 +1,7 @@
 # linux-dcui
 
 A small Linux console in the style of the classic VMware ESXi yellow-and-gray direct console. It is a single C11 program linked against libc, ncurses, and PAM. System stats are read from procfs, sysfs, and libc. The program does not shell out to collect them.
+<img width="1193" height="731" alt="image" src="https://github.com/user-attachments/assets/8bb6341f-7f3e-4b5f-b090-5b24cc783101" />
 
 The first CPU and throughput samples read `n/a`. The next one-second tick fills them in from the counters.
 
@@ -48,6 +49,7 @@ Run it in a terminal that is at least 80x23:
 ./linux-dcui
 ```
 
+<img width="1218" height="732" alt="image" src="https://github.com/user-attachments/assets/c2035eba-e787-4653-a962-c10b9c225129" />
 The yellow screen is visible without a login. After five minutes with no key it switches to black and white for one minute, then the screen turns off until any key wakes it. That key does not open a menu. F2 and F12 ask for an administrator username and password first, the same way the ESXi DCUI does. The login name starts as `root`. `root`, and members of the `sudo` or `wheel` group, are accepted when the password matches that account. Esc on the login screen returns to the dashboard. Esc from a menu logs out; the next F2 or F12 asks again.
 
 There is no key on the dashboard that drops to a shell. Ctrl+C does not exit. After login, System Customization lists Drop to local shell under View System Logs. Troubleshooting Options can turn on the tty1 console for the next reboot, and can exit the program.
@@ -55,7 +57,12 @@ There is no key on the dashboard that drops to a shell. Ctrl+C does not exit. Af
 ## Keys
 
 - `F2` asks for a login, then opens System Customization. `F2` again, or `Esc`, closes it.
+<img width="677" height="245" alt="image" src="https://github.com/user-attachments/assets/8b0ac21f-19ef-463f-ae78-6594a92a6637" />
+<img width="697" height="334" alt="image" src="https://github.com/user-attachments/assets/df969b48-b42f-4066-9fc2-c9105d703775" />
+
 - `F12` asks for a login, then opens Power Options. `Esc` cancels.
+<img width="588" height="246" alt="image" src="https://github.com/user-attachments/assets/d4367e00-ae6c-4d23-9b00-d527ae254468" />
+
 - On the dashboard, Up and Down scroll the interface list when Status says more are below. Page Up, Page Down, Home, and End move by more than one.
 - On the login screen, Tab or Up/Down moves between Login Name and Password. Enter submits. Esc cancels.
 - Inside a menu, Up/Down moves, Enter selects, `Esc` goes back one level.
